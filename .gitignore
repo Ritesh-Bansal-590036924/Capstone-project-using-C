@@ -1,0 +1,10 @@
+# Compiled files
+parking
+*.o
+*.a
+*.exe
+
+# Runtime data
+slots.txt
+parking_records.txt
+parking_report.txt
